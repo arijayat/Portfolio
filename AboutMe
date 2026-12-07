@@ -1,0 +1,99 @@
+## About me
+I'm a Computer Science student at Binus International University (GPA 3.51/4.00, graduating July 2027). I like building systems that handle real user data carefully: validated inputs, access control, and clear documentation. Alongside software projects I do NLP and healthcare AI research as a research assistant, and I hold the CEH certification.
+
+Currently: working on the Attentive booking and CRM platform for a real client as my capstone.
+Looking for: internships and entry-level roles in CRM, software development, QA, security and data. Available from January 2027.
+
+## Projects
+
+### 1. Attentive Care Connect: Booking, CRM and Sandbox Payments
+Capstone project, team of 3, for a real client (Attentive) | October 2026 - Present | [Live site](https://attentive.000439.xyz/)
+
+**Problem.** Attentive offers psychology consultations and needs one place where clients can book a session, the company can keep client and appointment records (CRM), and payments can be tested safely in a sandbox.
+
+**Solution.** A web platform covering consultation booking, client and appointment records, invoicing and Midtrans sandbox payments.
+
+**What I built**
+- **Foundation and architecture.** Set up the application foundation and recorded architecture decisions, so the team's technical choices are written down with their reasons.
+- **Availability management.** Built the tools to manage when consultations can be booked [add: who manages it, e.g. admin or psychologist, and what the booking page does with it].
+- **Google Calendar integration.** Integrated consultation appointments with Google Calendar [add: one-way or two-way sync, and what happens when an appointment changes].
+- **Email automation.** Email clients automatically when an overdue invoice requires a new booking. Also fixed booking email delivery [add: the cause, e.g. a configuration, sender or queue issue].
+- **Payments.** Adjusted the Midtrans payment duration [add: from what to what, and why].
+- **Documentation.** Wrote the web app user guide and troubleshooting documentation for [add: who uses it, e.g. client staff].
+
+**Stack:** React 19, React Router 7, Vite 8, Tailwind CSS 4, date-fns, react-day-picker, lucide-react, Node.js 24, Express 5, Prisma 6, PostgreSQL 16, Zod, JWT, bcryptjs, Nodemailer, PDFKit, Midtrans, Docker Compose, Mailpit, Cloudflare Tunnel | **Team:** 3 
+
+### 2. HealthCoverSim: Private Health Insurance Quote Simulator
+University assignment, October 2026 | https://github.com/ltu-23025528/CSE3CWA-Assessment-01.git
+
+**Problem.** Show how a quote is calculated for a private health insurance applicant, including the Lifetime Health Cover (LHC) loading that applies when someone has no prior hospital cover.
+
+**Solution.** A full-stack application that collects an applicant's details, validates them on the server, and returns a premium.
+
+**How it works**
+- **Premium rule.** For applicants with no prior hospital cover, the premium is loaded by 2% for each year of age over 30.
+- **Validation.** The server rejects ages outside 18-100, cover types other than Single, Couple or Family, and annual discounts outside 0-10%. It returns HTTP 422 (Unprocessable Content) for invalid input, because the request is well-formed but its values break the rules.
+- **Why server-side.** The checks run on the server, not only in the browser, so invalid data can't get through by calling the API directly.
+
+**Stack:** React, Node.js/Express, SQLite 
+
+### 3. YipHelp Support Server
+University project, September - December 2024 | https://github.com/arijayat/TrioWADS.git
+**Problem.** A customer support team needs tickets, knowledge-base articles and different permissions for different kinds of users.
+
+**Solution.** A REST API back end for a support ticketing system.
+
+**What I built**
+- Ticket management and a knowledge base
+- Role-based access control, so different user types can do different things
+- JWT authentication, password hashing, input validation and rate limiting to protect user data
+- Deployment with MongoDB Atlas, with the service exposed through Cloudflare Tunnel so no ports are opened on the host
+
+**Stack:** Node.js, Express, MongoDB
+
+### 4. STEMM Lab App
+University project, September - December 2025 | https://github.com/arijayat/MADFinalProject.git
+
+**Problem.** Helps students study by several activity
+
+**What I built**
+- Interactive charts for learning data (react-native-chart-kit) and a predictive UI
+- Regex-based content moderation for user input
+- 48 Jest unit tests and 7 end-to-end UI flows with Maestro
+- Production builds configured with EAS Build
+
+**Stack:** React Native, Expo, TypeScript
+
+### 5. Specification-Based Testing of Two Airline Websites
+University assessment, November 2026 | No public link
+
+- Derived test cases from the requirements instead of from the code
+- Designed and executed 32 test cases and recorded every result in a structured test log
+- Found 2 defects
+- Tool: Excel test-log template
+
+## Research
+Three IEEE conference papers (2025). My role in each:
+
+### BiLSTM vs IndoBERT for classifying Indonesian radiology reports (ICERA 2025)
+Why it matters: classifying radiology reports by hand takes a lot of effort and can lead to errors, so automating it could lower radiologists' workload.
+Data and method: 1,719 anonymized radiology reports from hospitals in Jakarta. BiLSTM used heavy preprocessing including SMOTE for class balance; IndoBERT, a transformer, needed much less.
+
+| Model | Accuracy | Macro F1 | Weighted F1 |
+|---|---|---|---|
+| IndoBERT | 93% | 88% | 93% |
+| BiLSTM | 92% | 86% | 91% |
+
+Result: IndoBERT performed better with less preprocessing, so hospitals can adopt it more easily.
+My role: compared two existing studies (one on BiLSTM, one on IndoBERT) and combined them into this single paper.
+
+### Retrieval-augmented LLMs with Indonesian clinical trial guidelines (ISRITI 2025)
+Why it matters: LLM chatbots sometimes give wrong medical information, so they need medical context.
+Method: the study added Indonesian clinical trial guidelines to LLMs using RAG, compared GPT, DeepSeek and Qwen, and compared DeepSeek with and without RAG. Answers were scored against ground truth from a general medical practitioner.
+Result: RAG significantly improved diagnosis correctness, and the choice of model did not make a statistically significant difference.
+My role: developed the Qwen-based chatbot used in the study, whose results were compared with ChatGPT and DeepSeek.
+
+### CipherShield: document file encryption and decryption (ICICyTA 2025)
+Why it matters: weak or missing encryption exposes organizations to data loss, penalties and lawsuits.
+What it is: a tool that encrypts and decrypts Word documents with keyboard shortcuts (the proposal planned Ctrl+E and Ctrl+D), using an encryption algorithm built on hash tables and other data structures (linked lists, arrays, trees).
+My role: built the encryption and decryption library (a final project for Data Structures, in a team of three). The app was later used by my lecturer in writing the paper.
