@@ -15,16 +15,18 @@ Capstone project, team of 3, for a real client (Attentive) | October 2026 - Pres
 
 **What I built**
 - **Foundation and architecture.** Set up the application foundation and recorded architecture decisions, so the team's technical choices are written down with their reasons.
-- **Availability management.** Built the tools to manage when consultations can be booked [add: who manages it, e.g. admin or psychologist, and what the booking page does with it].
-- **Google Calendar integration.** Integrated consultation appointments with Google Calendar [add: one-way or two-way sync, and what happens when an appointment changes].
-- **Email automation.** Email clients automatically when an overdue invoice requires a new booking. Also fixed booking email delivery [add: the cause, e.g. a configuration, sender or queue issue].
-- **Payments.** Adjusted the Midtrans payment duration [add: from what to what, and why].
-- **Documentation.** Wrote the web app user guide and troubleshooting documentation for [add: who uses it, e.g. client staff].
+- **Availability management.** Built the tools to manage when consultations can be booked.
+- **Google Calendar integration.** Integrated consultation appointments with Google Calendar.
+- **Email automation.** Email clients automatically when an overdue invoice requires a new booking. Also fixed booking email delivery.
+- **Payments.** Adjusted the Midtrans payment duration.
+- **Documentation.** Wrote the web app user guide and troubleshooting documentation for.
 
-**Stack:** React 19, React Router 7, Vite 8, Tailwind CSS 4, date-fns, react-day-picker, lucide-react, Node.js 24, Express 5, Prisma 6, PostgreSQL 16, Zod, JWT, bcryptjs, Nodemailer, PDFKit, Midtrans, Docker Compose, Mailpit, Cloudflare Tunnel | **Team:** 3 
+**Front-end:** React 19, React Router, Vite, Tailwind CSS
+**Back-end:** Node.js, Express, Prisma, PostgreSQL, Zod, JWT, Nodemailer, PDFKit
+**Payments and infrastructure:** Midtrans (sandbox), Docker Compose, Cloudflare Tunnel
 
 ### 2. HealthCoverSim: Private Health Insurance Quote Simulator
-University assignment, October 2026 | https://github.com/ltu-23025528/CSE3CWA-Assessment-01.git
+University assignment, October 2026 
 
 **Problem.** Show how a quote is calculated for a private health insurance applicant, including the Lifetime Health Cover (LHC) loading that applies when someone has no prior hospital cover.
 
@@ -54,7 +56,7 @@ University project, September - December 2024 | https://github.com/arijayat/Trio
 ### 4. STEMM Lab App
 University project, September - December 2025 | https://github.com/arijayat/MADFinalProject.git
 
-**Problem.** Helps students study by several activity
+**Problem.** A mobile app that helps students study through several learning activities.
 
 **What I built**
 - Interactive charts for learning data (react-native-chart-kit) and a predictive UI
